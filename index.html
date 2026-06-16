@@ -3,9 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Welcome to My Personal Space!</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+    <header>
+        <h1>Welcome to My Personal Space! 😎</h1>
+        <p>This page is all about me, my favorite media, and a small challenge for you.</p>
+    </header>
+    <hr>
+
+    <main>
+        <section>
+            <h2>About Me</h2>
+            <figure class="profile-pic">
+                <img src="C:\Users\HP\Downloads\download (7).jpg" alt="Nisila Perera Avatar">
+            </figure>
+            <p>My name is <strong>Nisila Perera</strong> and I am learning HTML web development. I love creating interactive things on the internet.</p>
+        </section>
+        <hr>
+
+        <section>
+            <h2>My Favorite Media</h2>
+            
+            <article class="media-item">
+                <h3>🎵 Listen to my favorite sound:</h3>
+                <audio controls>
+                    <source src="audio.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </article>
+
+            <article class="media-item">
+                <h3>📺 Watch this cool clip:</h3>
+                <video controls width="400">
+                    <source src="video.mp4" type="video/mp4">
+                    Your browser does not support the video element.
+                </video>
+            </article>
+        </section>
+        <hr>
+
+        <section>
+            <h2>🧠 Mini Quiz: Test Your Knowledge!</h2>
+            <p>Read the questions below and select the correct answer.</p>
+
+            <form>
+                <fieldset>
+                    <legend>Question 1: What does HTML stand for?</legend>
+                    <label>
+                        <input type="radio" name="q1" value="a"> Hyper Text Multiple Language
+                    </label>
+                    <label>
+                        <input type="radio" name="q1" value="b"> Hyper Text Markup Language
+                    </label>
+                    <label>
+                        <input type="radio" name="q1" value="c"> Home Tool Markup Language
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 2: Which HTML tag is used to make text bold?</legend>
+                    <label>
+                        <input type="radio" name="q2" value="a"> &lt;italic&gt;
+                    </label>
+                    <label>
+                        <input type="radio" name="q2" value="b"> &lt;bold&gt;
+                    </label>
+                    <label>
+                        <input type="radio" name="q2" value="c"> &lt;b&gt; or &lt;strong&gt;
+                    </label>
+                </fieldset>
+
+                <p class="form-buttons">
+                    <input type="reset" value="Clear Answers">
+                    <input type="submit" value="Submit Quiz">
+                </p>
+            </form>
+        </section>
+    </main>
+    <hr>
+
+    <footer>
+        <p>Created with ❤️ by an ICT Student.</p>
+    </footer>
+
 </body>
 </html>
